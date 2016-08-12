@@ -1,7 +1,7 @@
 # KGM-Web-Scraping Sayfasına Hoşgeldiniz
 #AccPo
 Verilerinizi Netdata üzerinde tuttuktan sonra dilerseniz bu verileriniz üzerinde Ekleme/Silme/Güncelleme gibi işlemleri kolaylıkla ve Netdata'ya giriş yapmaksızın uygulamanız üzerinden yapabilirsiniz.
-Bunu yapmak için öncelikle projenizi oluşturmanız ve bunu erişime açmanız gerekmektedir.Erişime açılan projenın apıkey'ini kullanmak üzere alıyoruz.Netdata da silmek , eklemek gibi temel işlemlerin soap kodları mevcuttur.
+Bunu yapmak için öncelikle projenizi oluşturmanız ve bunu erişime açmanız gerekmektedir.Erişime açılan projenın apıkey'ini kullanmak üzere aldıktan sonra netdata da silmek , eklemek gibi temel işlemlerin soap envelope kodları ile işlemlerimizi kolayca gerçekleştiriyoruz.
 
 #AccPo Veri Ekleme
 Aşağıda örnek bir uygulama için AccPo oluşturduktan sonra veri eklemek istediğinizde kullanmanız gereken soap envelope kodu yer almaktadır. Farklı programlama dillerinde bu kodu dilediğiniz gibi kullanabilirsiniz. Bunun için tek yapmanız gereken projenizde bir AccPo oluşturmak ve uygulamanız üzerinden bir WebRequest oluşturmak.(Örnek:Çalışma Yapılan Yollar)
